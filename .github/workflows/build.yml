@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   pc:
+    timeout-minutes: 20
     name: PC app + core tests
     runs-on: windows-latest
     steps:
@@ -35,6 +36,7 @@ jobs:
           if-no-files-found: error
 
   android:
+    timeout-minutes: 20
     name: Android app
     runs-on: ubuntu-latest
     steps:
@@ -63,6 +65,7 @@ jobs:
           if-no-files-found: error
 
   release:
+    timeout-minutes: 20
     name: GitHub release
     if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.version != '')
     needs: [pc, android]

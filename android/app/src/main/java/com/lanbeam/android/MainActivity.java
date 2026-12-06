@@ -481,7 +481,7 @@ public final class MainActivity extends Activity implements LanBeamService.UiLis
                     cm.setPrimaryClip(android.content.ClipData.newPlainText("LanBeam raporu", text));
                     Toast.makeText(this, "Rapor kopyalandı; açılan sayfaya yapıştırın", Toast.LENGTH_LONG).show();
                     try {
-                        startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/avsessisozx/lanbeam/issues/new")));
+                        startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/bengutamga/lanbeam/issues/new")));
                     } catch (Exception ignored) {}
                 }).show();
     }

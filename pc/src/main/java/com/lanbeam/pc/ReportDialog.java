@@ -125,7 +125,7 @@ final class ReportDialog {
         gh.addActionListener(e -> {
             Toolkit.getDefaultToolkit().getSystemClipboard().setContents(new StringSelection(area.getText()), null);
             Dialogs.message(d, "LanBeam", "Rapor panoya kopyalandı. Açılan sayfada yapıştırın (Ctrl+V).", Dialogs.Level.INFO);
-            try { Desktop.getDesktop().browse(new URI("https://github.com/avsessisozx/lanbeam/issues/new")); } catch (Exception ignored) {}
+            try { Desktop.getDesktop().browse(new URI("https://github.com/bengutamga/lanbeam/issues/new")); } catch (Exception ignored) {}
         });
         Widgets.Btn close = new Widgets.Btn("Kapat", Widgets.Kind.PRIMARY);
         close.addActionListener(e -> d.dispose());
